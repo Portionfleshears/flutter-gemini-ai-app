@@ -8,11 +8,11 @@
 
 <br/>
 
-<a href="https://share.google/UXuQt1IlUinUEl1Da"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-FF9068?style=for-the-badge&logo=flutter&logoColor=white&labelColor=53389E" height="44" alt="Explore project" /></a>
+<a href="https://share.google/l1aoocWItGqRAQBte"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-FF9068?style=for-the-badge&logo=flutter&logoColor=white&labelColor=53389E" height="44" alt="Explore project" /></a>
 &nbsp;
-<a href="https://share.google/UXuQt1IlUinUEl1Da"><img src="https://img.shields.io/badge/GET_STARTED-53389E?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=30235A" height="44" alt="Get started" /></a>
+<a href="https://share.google/l1aoocWItGqRAQBte"><img src="https://img.shields.io/badge/GET_STARTED-53389E?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=30235A" height="44" alt="Get started" /></a>
 &nbsp;
-<a href="https://share.google/UXuQt1IlUinUEl1Da"><img src="https://img.shields.io/badge/PROJECT_LINK-2D9CDB?style=for-the-badge&logo=github&logoColor=white&labelColor=155A84" height="44" alt="Project link" /></a>
+<a href="https://share.google/l1aoocWItGqRAQBte"><img src="https://img.shields.io/badge/PROJECT_LINK-2D9CDB?style=for-the-badge&logo=github&logoColor=white&labelColor=155A84" height="44" alt="Project link" /></a>
 
 <br/><br/>
 
@@ -169,7 +169,7 @@ Use the project link above. Review the destination and files before installing o
 
 ### Ready to explore mobile AI?
 
-<a href="https://share.google/UXuQt1IlUinUEl1Da"><img src="https://img.shields.io/badge/OPEN_FLUTTER_GEMINI_AI_APP-FF9068?style=for-the-badge&logo=flutter&logoColor=white&labelColor=53389E" height="52" alt="Open Flutter Gemini AI App" /></a>
+<a href="https://share.google/l1aoocWItGqRAQBte"><img src="https://img.shields.io/badge/OPEN_FLUTTER_GEMINI_AI_APP-FF9068?style=for-the-badge&logo=flutter&logoColor=white&labelColor=53389E" height="52" alt="Open Flutter Gemini AI App" /></a>
 
 <br/><br/>
 
